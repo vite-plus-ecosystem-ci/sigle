@@ -22,9 +22,9 @@ packages:
 catalog:
   # Pinned with vitest, which requires the same version
   "@vitest/coverage-v8": 5.1.2
-  vite: npm:@voidzero-dev/vite-plus-core@0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5
+  vite: npm:@voidzero-dev/vite-plus-core@0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac
   vitest: 5.1.2
-  vite-plus: 0.0.0-commit.c66ad494b0b6772fec79d2c97c0bef90b4c3deb5
+  vite-plus: 0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac
 overrides:
   vite@*: "catalog:"
   vitest@*: "catalog:"
