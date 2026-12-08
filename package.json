@@ -10,7 +10,7 @@
     "repos:sync": "./scripts/sync-repos.sh",
     "test": "turbo test",
     "test:coverage": "turbo test:coverage",
-    "prepare": "vp config && effect-tsgo patch --oxlint --tsrs",
+    "prepare": "vp config",
     "version": "pnpm changeset version && pnpm vp fmt && pnpm install --lockfile-only"
   },
   "devDependencies": {
