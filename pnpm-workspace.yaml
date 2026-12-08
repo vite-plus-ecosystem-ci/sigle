@@ -58,3 +58,4 @@ minimumReleaseAgeExclude:
   - "@vitest/*"
   - effect
   - "@effect/*"
+  - yuku
