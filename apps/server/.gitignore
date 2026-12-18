@@ -7,3 +7,4 @@ dist
 !.env.mainnet
 !.env.testnet
 !.env.testnet.local
+.vitest/
